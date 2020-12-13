@@ -1,1 +1,1 @@
-https://savunmaerp.wordpress.com/wiki!
+https://savunmaerp.wordpress.com/wiki
