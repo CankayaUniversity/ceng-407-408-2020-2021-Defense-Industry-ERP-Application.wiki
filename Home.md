@@ -10,6 +10,6 @@
 ## **DOCUMENTS**
 
 
-* [Project Work Plan](https://drive.google.com/file/d/1KQQK0rjlZhqoRvrQGohqEHNK2_IWpxP9/view?usp=sharing)
+* ![Project Work Plan](https://drive.google.com/file/d/1KQQK0rjlZhqoRvrQGohqEHNK2_IWpxP9/view?usp=sharing)
 * [Software Requirements Specification](https://drive.google.com/file/d/1hk0pc8aGWB5bUlyVB_Xzr4v5QxgyXw8J/view?usp=sharing)
 * [WebPage](https://savunmaerp.wordpress.com/)
