@@ -23,12 +23,12 @@ The Defense Industry ERP project is a web-based, fully protected (2048 bit) encr
 
 Project objectives
 
--To ensure that the control of all the projects the company is working on is done through a single application, regardless of time and place.
--Eliminating paperwork.
--Making and recording performance criteria based on data.
--Taking advantage of online data retention methods.
--Minimizing manpower in project management.
--Instant tracking of cost reports after correct calculations from the right source
+ -    To ensure that the control of all the projects the company is working on is done through a single application, regardless of time and place.
+ -    Eliminating paperwork.
+ -    Making and recording performance criteria based on data.
+ -    Taking advantage of online data retention methods.
+ -    Minimizing manpower in project management.
+ -    Instant tracking of cost reports after correct calculations from the right source
 
 ## 1.3	Definitions, Abbreviations, Acronyms
 
@@ -128,87 +128,87 @@ There are no external interface requirements on ERP Application.
 
 ## 3.2	  Functions
 ### 3.2.1	All User Functions
-_### 3.2.1.1	All_User_Login Function_
+### 3.2.1.1	All_User_Login Function
 
-_**Introduction:**_ All users can log in with the usernames and passwords given by the system administrator.
-_**Input:**_ username, password.
-_**Action:**_ Users will go to the login page and then enter their username and password. The function will check if the username and password match. According to the result, the system will grant access to the user or function will display an error message.
-_**Output:**_ The user will encounter an error message or the user panel will open.
+*  _**Introduction:**_ All users can log in with the usernames and passwords given by the system administrator.
+*  _**Input:**_ username, password.
+*  _**Action:**_ Users will go to the login page and then enter their username and password. The function will check if the username and password match. According to the result, the system will grant access to the user or function will display an error message.
+*  _**Output:**_ The user will encounter an error message or the user panel will open.
 
 ### 3.2.2	 System Manager Functions
 ### 3.2.2.1	 Administrator_Add_User Function
 
-_**Introduction:**_ It will enable new users to be added to the ERP system and to define the roles of users to the system.
-_**Input:**_ first name, last name, username, password, role.
-_**Action:**_ Administrator activates the function and enters the new user's name, surname, username and role. The function checks if the user exists in the database, if there is another user with the same username, it returns a message to change. As a result, an error message occurs if the user cannot be added to the system, or a confirmation message if the user can be added.
-_**Output:**_ A "user created" message or error message is issued.
+* _**Introduction:**_ It will enable new users to be added to the ERP system and to define the roles of users to the system.
+* _**Input:**_ first name, last name, username, password, role.
+* _**Action:**_ Administrator activates the function and enters the new user's name, surname, username and role. The function checks if the user exists in the database, if there is another user with the same username, it returns a message to change. As a result, an error message occurs if the user cannot be added to the system, or a confirmation message if the user can be added.
+* _**Output:**_ A "user created" message or error message is issued.
 
 ### 3.2.2.2	 Administrator_Delete_User Function
 
-_**Introduction:**_ It will ensure that users are deleted from the ERP system.
-_**Input:**_ username. 
-_**Action:**_ Administrator activates the function and enters the user's username. The activated function checks if the username exists in the database. As a result of the function, a message is given by the system that the user has been deleted or a message is displayed for the error that occurs in the system.
-_**Output:**_ Displays a message "User deleted" or a message for the error that occurred.
+* _**Introduction:**_ It will ensure that users are deleted from the ERP system.
+* _**Input:**_ username. 
+* _**Action:**_ Administrator activates the function and enters the user's username. The activated function checks if the username exists in the database. As a result of the function, a message is given by the system that the user has been deleted or a message is displayed for the error that occurs in the system.
+* _**Output:**_ Displays a message "User deleted" or a message for the error that occurred.
 
 ### 3.2.2.3	 Administrator_Update_User Function
 
-_**Introduction:**_ Have an administrator in the ERP system update users' credentials.
-_**Input:**_ name, surname, username, role,
-**_Action:_** The system administrator takes action to change the credentials of the selected user. New credentials are entered for user fields. This function used checks whether the username is in the database. As a result of the check made by the system, an error message is displayed indicating that the user information cannot be updated or updated.
-_**Output:**_ A confirmation message such as "User information has been updated" is displayed or an error message is displayed indicating that the function could not be performed.
+* _**Introduction:**_ Have an administrator in the ERP system update users' credentials.
+* _**Input:**_ name, surname, username, role,
+* **_Action:_** The system administrator takes action to change the credentials of the selected user. New credentials are entered for user fields. This function used checks whether the username is in the database. As a result of the check made by the system, an error message is displayed indicating that the user information cannot be updated or updated.
+* _**Output:**_ A confirmation message such as "User information has been updated" is displayed or an error message is displayed indicating that the function could not be performed.
 
 ### 3.2.3	 Product Process Functions
 ### 3.2.3.1	 InputQuality_Process Function
 
-_**Introduction: **_The stage where the first checks of incoming products in the ERP system are made.
-**_Input:_** job_ order, order_no, stock_no, quantity, date, company_name, Box_content_table {part_no, military_stok_no, p_order, incoming_add, lot_batch_no, remark}
-**_Action: _**The expected records of the product that comes to the input quality stage are entered as input to the system. As a result of these inputs, if there are no missing parts, if there are no errors or troubles, approval is taken from the Entry Quality phase and the next step is passed.
-_**Output:**_ Error message or a confirmation message will be displayed.
+* _**Introduction:**_ The stage where the first checks of incoming products in the ERP system are made.
+* _**Input:**_ job_ order, order_no, stock_no, quantity, date, company_name, Box_content_table {part_no, military_stok_no, p_order, incoming_add, lot_batch_no, remark}
+* _**Action:**_ The expected records of the product that comes to the input quality stage are entered as input to the system. As a result of these inputs, if there are no missing parts, if there are no errors or troubles, approval is taken from the Entry Quality phase and the next step is passed.
+* _**Output:**_ Error message or a confirmation message will be displayed.
 
 ### 3.2.3.2	Warehouse Function
 
-_**Introduction:**_ Products from the input quality phase are products reserved for use in a project. For this reason, they are entitled to enter the warehouse.
-_**Input: **_job_ order, order_no, inventory_no, quantity, date, company_name, warehouse_place, input_date, delivery_field, exit_date, remark.
-_**Action:**_ The products that come out of the input quality phase take their places in the warehouse, the project of the products that arrive here and their location in the warehouse are determined. They are waiting here until the products are processed. The person managing and viewing the warehouse page can see the detailed information screen for the products.
-_**Output:**_ Error message or a confirmation message will be displayed.
+* _**Introduction:**_ Products from the input quality phase are products reserved for use in a project. For this reason, they are entitled to enter the warehouse.
+* _**Input: **_job_ order, order_no, inventory_no, quantity, date, company_name, warehouse_place, input_date, delivery_field, exit_date, remark.
+* _**Action:**_ The products that come out of the input quality phase take their places in the warehouse, the project of the products that arrive here and their location in the warehouse are determined. They are waiting here until the products are processed. The person managing and viewing the warehouse page can see the detailed information screen for the products.
+* _**Output:**_ Error message or a confirmation message will be displayed.
  
 ### 3.2.3.3	Production_Process Function
 
-_**Introduction:**_ Products that leave the warehouse come to the 'Production' Phase, which is the first stage of production. Products are processed at this stage and sent to the next stage for control.
-_**Input:**_ depot_input_date, repository_input_date, update_date, production_type, harness_type, job_ order, order_no, stock_no, quantity, remaining_quantity, company_name, status, notification_no, production_responsible, remark.
-_**Action:**_  After products leave the warehouse phase, they come to the Production phase. Here, the production process of the company starts and this process continues until the first production phase of the products is completed. After the process of the product is completed, the product is kept ready to be tested and this is reflected in the system.
-_**Output:**_ Error message or a confirmation message will be displayed.
+* _**Introduction:**_ Products that leave the warehouse come to the 'Production' Phase, which is the first stage of production. Products are processed at this stage and sent to the next stage for control.
+* _**Input:**_ depot_input_date, repository_input_date, update_date, production_type, harness_type, job_ order, order_no, stock_no, quantity, remaining_quantity, company_name, status, notification_no, production_responsible, remark.
+* _**Action:**_  After products leave the warehouse phase, they come to the Production phase. Here, the production process of the company starts and this process continues until the first production phase of the products is completed. After the process of the product is completed, the product is kept ready to be tested and this is reflected in the system.
+* _**Output:**_ Error message or a confirmation message will be displayed.
 
 ### 3.2.3.4	Quality_Control_ Process
 
-_**Introduction:**_ The quality control process consists of two stages. The product that is approved by the Intermediate quality control and the Final Quality Control goes to the delivery stage, meaning the production process is over. In Interim Controls, the product is subject to control after the operations in a certain process.
-_**Input:**_ job_ order, order_no, stock_no, quantity, remaining_mount, company_name, status, notification_no, control_person, remark.
-_**Action:**_ The product that comes to the Interim Quality Control process is checked for the processes up to that stage in the production phase, accordingly, the status is informed and returns to the production process. In the last Quality Control Phase, the final checks of the product are made, if it does not pose a problem and is ready for shipment, a COC file is created and forwarded to the shipping unit. If the product is found to be defective in the Final Quality Control phase, it is directed back to the Production Phase.
-**_Output:_** Error message or a confirmation message will be displayed.
+* _**Introduction:**_ The quality control process consists of two stages. The product that is approved by the Intermediate quality control and the Final Quality Control goes to the delivery stage, meaning the production process is over. In Interim Controls, the product is subject to control after the operations in a certain process.
+* _**Input:**_ job_ order, order_no, stock_no, quantity, remaining_mount, company_name, status, notification_no, control_person, remark.
+* _**Action:**_ The product that comes to the Interim Quality Control process is checked for the processes up to that stage in the production phase, accordingly, the status is informed and returns to the production process. In the last Quality Control Phase, the final checks of the product are made, if it does not pose a problem and is ready for shipment, a COC file is created and forwarded to the shipping unit. If the product is found to be defective in the Final Quality Control phase, it is directed back to the Production Phase.
+* **_Output:_** Error message or a confirmation message will be displayed.
 
 ### 3.2.3.5	Test_Process Function
 
-**_Introduction:_** Every product that is completely finished is tested. It is the stage to be done before the final quality stage.
-**_Input:_** job_ order, order_no, stock_no, quantity, remaining_mount, company_name, 
-test_type, test_entry_date, test_reports, test_output_date, remark.
-_**Action:**_ Before taking the product to the final control, it should be tested. During the test phase, the products should be tested for connection, sprinkler, electrical etc. enters the tests. Reporting is required for each test. Testing for the accuracy of the product sent to the customer is an important rule.
-**_Output:_** Error message or a confirmation message will be displayed.
+* **_Introduction:_** Every product that is completely finished is tested. It is the stage to be done before the final quality stage.
+* **_Input:_** job_ order, order_no, stock_no, quantity, remaining_mount, company_name, 
+* test_type, test_entry_date, test_reports, test_output_date, remark.
+* _**Action:**_ Before taking the product to the final control, it should be tested. During the test phase, the products should be tested for connection, sprinkler, electrical etc. enters the tests. Reporting is required for each test. Testing for the accuracy of the product sent to the customer is an important rule.
+* **_Output:_** Error message or a confirmation message will be displayed.
 
 ### 3.2.3.6	Shipment_Process Function
 
-**_Introduction:_** The products that come to the delivery stage are products that have passed all kinds of controls and prepared the necessary documents.
-_**Input:**_ job_ order, order_no, stock_no, quantity, remaining_mount, company_name, shipment_date, invoice_number, shipment_count, remark.
-_**Action:**_ During the delivery phase, it is anticipated that all the processes of the products, namely the production, quality and preparation of the necessary documents, are completed. At this stage, the product is dismissed from the company and the product leaves the company to be delivered to the customer.
-**_Output:_** Error message or a confirmation message will be displayed.
+* **_Introduction:_** The products that come to the delivery stage are products that have passed all kinds of controls and prepared the necessary documents.
+* _**Input:**_ job_ order, order_no, stock_no, quantity, remaining_mount, company_name, shipment_date, invoice_number, shipment_count, remark.
+* _**Action:**_ During the delivery phase, it is anticipated that all the processes of the products, namely the production, quality and preparation of the necessary documents, are completed. At this stage, the product is dismissed from the company and the product leaves the company to be delivered to the customer.
+* **_Output:_** Error message or a confirmation message will be displayed.
 
 
 ### 3.2.4	 Human Resources Function
 ### 3.2.4.1	 Performance_Assessment_Process
 
-**_Introduction:_** Due to the number of employees of the firm and the diversity in the units, we have included this in ERP in order to transfer the performance reports to digital. The authorized manager can control all performance criteria, leaves and overtime hours of the personnel working in the institution. This information can also be provided by an authorized unit supervisor and can be entered periodically as input.
-_**Input:**_ p_name, p_surname, p_id, work_time, leave_day, extra_time, task, payment_information, tel_no, e-mail.
-**_Action:_** The information of all personnel working in the institution is entered into the system, then the authorized unit supervisor regularly enters the performance criteria of the personnel in his team (eg extra work, used leaves, requested advances) The authorized manager can instantly access all performance reports at any time. . In addition to helping with decision making and promotions, it plays an important role in improving performance.
-_**Output:**_ Display for Manager
+* **_Introduction:_** Due to the number of employees of the firm and the diversity in the units, we have included this in ERP in order to transfer the performance reports to digital. The authorized manager can control all performance criteria, leaves and overtime hours of the personnel working in the institution. This information can also be provided by an authorized unit supervisor and can be entered periodically as input.
+* _**Input:**_ p_name, p_surname, p_id, work_time, leave_day, extra_time, task, payment_information, tel_no, e-mail.
+* **_Action:_** The information of all personnel working in the institution is entered into the system, then the authorized unit supervisor regularly enters the performance criteria of the personnel in his team (eg extra work, used leaves, requested advances) The authorized manager can instantly access all performance reports at any time. . In addition to helping with decision making and promotions, it plays an important role in improving performance.
+* _**Output:**_ Display for Manager
 
 ## 3.3	 Performance Requirements
 
@@ -246,6 +246,9 @@ Codes to be uploaded to the remote WEB Server will be hosted on a Windows-based 
 
 
 # 4	Appendix
+
+![image](https://user-images.githubusercontent.com/73291122/103480224-19765600-4de4-11eb-91c6-ef1dd42dc629.png)
+
 
 
 
