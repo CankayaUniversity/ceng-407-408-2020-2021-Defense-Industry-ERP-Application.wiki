@@ -1,1 +1,0 @@
-[Software Requirements Specification](https://drive.google.com/file/d/1hk0pc8aGWB5bUlyVB_Xzr4v5QxgyXw8J/view?usp=sharing)
