@@ -19,3 +19,5 @@
 * [Software Requirements Specification](https://drive.google.com/file/d/1DNvELfOVw3W2wE48hl63Ada3cT8RF3Oa/view?usp=sharing)
 
 * [Software Design Description](https://drive.google.com/file/d/1LUWxuD8Tds_hH2tK5G5rvfA-73g03SIJ/view?usp=sharing)
+
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Defense-Industry-ERP-Application/wiki/Project-Report)
