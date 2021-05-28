@@ -24,5 +24,5 @@
 ![Criteria](https://user-images.githubusercontent.com/73291023/120034644-061f8d80-c006-11eb-84f3-ccd556aedb33.jpeg)
 
 ## 1.4	Conclusion
-In our project, each user has an assigned role and according to these roles, there is permission to access the pages and the status to make changes on the page. After the test phase, we tested and confirmed that our project is usable. Each user can access the pages belonging to his / her role and provide changes. Authorized users make the project ready for use by making the necessary product additions and changes.
+In our project, each user has an assigned role and according to these roles, there is permission to access the pages and the status to make changes on the page. After the test phase, we tested and confirmed that our project is usable. Users can access pages belonging to their role and make changes. Authorized users make the project ready for use by making the necessary product additions and changes.
 
