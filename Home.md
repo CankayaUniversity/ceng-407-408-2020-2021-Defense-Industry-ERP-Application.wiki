@@ -23,3 +23,5 @@
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Defense-Industry-ERP-Application/wiki/Project-Report)
 
 * [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Defense-Industry-ERP-Application/wiki/Test-Plan)
+
+*[Test Plan Result](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Defense-Industry-ERP-Application/wiki/Test-Plan-Result)
