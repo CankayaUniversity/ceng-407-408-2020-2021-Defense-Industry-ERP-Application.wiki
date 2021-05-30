@@ -291,3 +291,5 @@ The admin must change the authority of the user when necessary.
 ![image](https://user-images.githubusercontent.com/73291023/120102934-f8791d80-c155-11eb-9292-1589f21219ac.png)
 ## 6.59 ADM.DEL
 ![image](https://user-images.githubusercontent.com/73291023/120102944-0464df80-c156-11eb-81bd-210202b3e936.png)
+## 6.59 ADM.EDIT
+![image](https://user-images.githubusercontent.com/73291023/120102958-1181ce80-c156-11eb-8d40-28edbc806827.png)
