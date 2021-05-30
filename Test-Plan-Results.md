@@ -9,9 +9,9 @@
 ![7](https://user-images.githubusercontent.com/73291023/120039634-f146f800-c00d-11eb-8144-3df8c84e4c96.jpeg)
 ![8](https://user-images.githubusercontent.com/73291023/120039642-f2782500-c00d-11eb-84e5-8affa5bf7ae5.jpeg)
 ![9](https://user-images.githubusercontent.com/73291023/120039647-f5731580-c00d-11eb-8298-53bc84cdc785.jpeg)
-![10](https://user-images.githubusercontent.com/73291023/120039648-f60bac00-c00d-11eb-8ed6-ba92809a6c33.jpeg)
+![10](https://user-images.githubusercontent.com/73291023/120100266-8948fc80-c148-11eb-8568-3eac507b54a9.jpeg)
 ![11](https://user-images.githubusercontent.com/73291023/120039650-f60bac00-c00d-11eb-934e-c8b0efd19cca.jpeg)
-![12](https://user-images.githubusercontent.com/73291023/120040301-f3f61d00-c00e-11eb-8fb1-e222d831a5ac.jpeg)
+![12](https://user-images.githubusercontent.com/73291023/120100242-5999f480-c148-11eb-88f3-458810556b7e.jpeg)
 ![13](https://user-images.githubusercontent.com/73291023/120039652-f60bac00-c00d-11eb-906b-0f92117b62b5.jpeg)
 ## _Admin Mode Test Case_
 ![adminbaşlangıç](https://user-images.githubusercontent.com/73291023/120039654-f60bac00-c00d-11eb-88bb-4b59a8f7697a.jpeg)
