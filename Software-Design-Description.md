@@ -298,7 +298,7 @@ ERP system; It will be used by tester, warehouseman, human resource, first quali
 
 ## 7.2 Database Diagram
 
-![SDD_Figure15](https://user-images.githubusercontent.com/73291122/103477052-e627cd00-4dcb-11eb-85a6-49c28b19b678.png)
+![dp_ERP_yeni](https://user-images.githubusercontent.com/73291122/120684763-c0e8d900-c4a7-11eb-8719-80b5c35586f6.jpeg)
 
 ## 7.3 ER Diagram
 
