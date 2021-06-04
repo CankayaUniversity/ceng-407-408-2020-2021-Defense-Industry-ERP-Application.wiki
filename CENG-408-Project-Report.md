@@ -1172,7 +1172,7 @@ The admin must change the authority of the user when necessary.
 ![image](https://user-images.githubusercontent.com/73291023/120102958-1181ce80-c156-11eb-8d40-28edbc806827.png)
 
 # 7. TEST RESULTS
-##7.1 Individual Test Results
+## 7.1 Individual Test Results
 ![1](https://user-images.githubusercontent.com/73291023/120039607-e7bd9000-c00d-11eb-8817-15075de42ceb.jpeg)
 ![2](https://user-images.githubusercontent.com/73291023/120039609-e8eebd00-c00d-11eb-8528-2e381ba3a9f9.jpeg)
 ![3](https://user-images.githubusercontent.com/73291023/120039617-eb511700-c00d-11eb-99c6-255d9aa44110.jpeg)
@@ -1190,7 +1190,7 @@ The admin must change the authority of the user when necessary.
 ![adminbaşlangıç](https://user-images.githubusercontent.com/73291023/120039654-f60bac00-c00d-11eb-88bb-4b59a8f7697a.jpeg)
 ![admindevam](https://user-images.githubusercontent.com/73291023/120039655-f60bac00-c00d-11eb-8a5c-4db3b4dfca08.jpeg)
 
-##7.2 Summary of Test Results
+##  7.2 Summary of Test Results
 ![summary](https://user-images.githubusercontent.com/73291023/120039672-fc9a2380-c00d-11eb-906c-9a201b874650.jpeg)
 
 ## 7.3 Exit Criteria
@@ -1200,3 +1200,16 @@ The admin must change the authority of the user when necessary.
 In our project, each user has an assigned role and according to these roles, there is permission to access the pages and the status to make changes on the page. After the test phase, we tested and confirmed that our project is usable. Users can access pages belonging to their role and make changes. Authorized users make the project ready for use by making the necessary product additions and changes.
 
 # 8.Conclusion
+It will now be possible for them to easily handle all of the resource planning and process management works we have prepared for CDK Defense on digital platforms. Our WEB project, which is variable and easy to be updated and added on the software side, will be available for use by other defense industry companies according to demand. While doing this project, the logic of WEB applications, working with ASP.NET Core, JavaScript, seeing the relationships of C# languages ​​in the background and foreground, making interface experiments to help us think creatively, using ASP.NET and WEB pages that we learned in school curriculum, as well as the database effectively. we gained a lot of experience. At the same time, as a different experience, we have gained experience about how the process progresses when software is developed directly for a customer/organization, and important issues to be considered in ensuring customer satisfaction. We have experience in developing relations between the customer and the software team, producing solutions according to the wishes of the customer and adapting / persuading / marketing it. This application has given us important experiences in subjects such as advanced engineering, human relations and business life.
+
+## Our Way of Working
+While developing the project, we did our work by considering some software - design styles. Our most basic logic is;
+
+-Prototyping. Requirements are collected quickly and work begins. Developers and users meet around the same table and decide on all the outputs to be obtained from the software, how to provide the necessary inputs for these outputs, how to protect them, and what processes they will undergo. We used the logic of prototyping continuously in our meetings with the company.
+
+The second style we take as a basis is;
+-Spiral Model
+The Spiral model emphasizes that it is imperative to return to the same phases, the Spiral model considers the risks that are ignored in the waterfall model, The Project is divided into cycles and the risks of each cycle are handled separately. In this way, it is possible to transfer the company's production process to the most accurate application in the ERP project.
+## Special Thanks
+
+We would like to thank first of all our teacher Roya Choupani who helped and supported us in this project, our school research assistant Kaan Çağhan Özaydın for their support in technical matters, CDK Defense company employees and the board of directors.
