@@ -641,39 +641,41 @@ Design Document parts are:
 ### 5.3.1 Tables
 ### 5.3.1.1 Admin Table
 
-![SDD_7 1 1](https://user-images.githubusercontent.com/73291122/104565825-eb073f00-565d-11eb-94a8-5079b880cdbd.png)
+![admintable](https://user-images.githubusercontent.com/73291023/120757876-c848ca80-c519-11eb-8534-e33dfea3865a.jpeg)
 
 ### 5.3.1.2 Accounting Table
 
-![SDD_7 1 2](https://user-images.githubusercontent.com/73291122/104565835-efcbf300-565d-11eb-892a-6177673f7c0b.png)
+![accounting](https://user-images.githubusercontent.com/73291023/120757873-c848ca80-c519-11eb-9924-c4df634b4aad.jpeg)
 
 ### 5.3.1.3 FirstQuality Table
 
-![SDD_7 1 3](https://user-images.githubusercontent.com/73291122/104565842-f2c6e380-565d-11eb-84c3-fdf60d677d46.png)
+![firstq](https://user-images.githubusercontent.com/73291023/120757866-c67f0700-c519-11eb-8831-be8d1a38679d.jpeg)
 
 ### 5.3.1.4 HumanResources Table
 
-![SDD_7 1 4](https://user-images.githubusercontent.com/73291122/104565848-f5c1d400-565d-11eb-982f-51d6c423c970.png)
+![humanre](https://user-images.githubusercontent.com/73291023/120757868-c67f0700-c519-11eb-8f53-f1c46505d2a5.jpeg)
 
 ### 5.3.1.5 Production Table
 
-![SDD_7 1 5](https://user-images.githubusercontent.com/73291122/104565855-f8bcc480-565d-11eb-8b50-a1e360f92dac.png)
+![production](https://user-images.githubusercontent.com/73291023/120757869-c7179d80-c519-11eb-9718-909e3816b449.jpeg)
 
 ### 5.3.1.6 Warehouse Table
 
-![SDD_7 1 6](https://user-images.githubusercontent.com/73291122/104565871-fc504b80-565d-11eb-8b77-9efa86e3a8ae.png)
+![warehouse](https://user-images.githubusercontent.com/73291023/120757872-c7b03400-c519-11eb-92e1-0daf84c670cd.jpeg)
 
 ### 5.3.1.7 Shipment Table
 
-![SDD_7 1 7](https://user-images.githubusercontent.com/73291122/104565878-ffe3d280-565d-11eb-83ae-1ea1b13eefa4.png)
+![shipment](https://user-images.githubusercontent.com/73291023/120757871-c7b03400-c519-11eb-9bc1-97b8b2e7755f.jpeg)
 
 ### 5.3.1.8 RecordProduct Table
 
-![SDD_7 1 8](https://user-images.githubusercontent.com/73291122/104565887-03775980-565e-11eb-8b3f-896b1375a92c.png)
+
+![recordproduct](https://user-images.githubusercontent.com/73291023/120757870-c7179d80-c519-11eb-842b-b7827a4a614a.jpeg)
+
 
 ### 5.3.2 Database Diagram
 
-![database](https://user-images.githubusercontent.com/73291122/104566148-4cc7a900-565e-11eb-9b96-d2f4a17e6f94.png)
+![database](https://user-images.githubusercontent.com/73291023/120758077-11991a00-c51a-11eb-91b3-696793342a6c.jpeg)
 
 ## 5.4 Use case realizations
 ERP system; It will be used by tester, warehouseman, human resource, first qualifier, qualifier, admin,
