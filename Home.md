@@ -20,7 +20,7 @@
 
 * [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Defense-Industry-ERP-Application/wiki/Software-Design-Description)
 
-* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Defense-Industry-ERP-Application/wiki/Project-Report)
+* [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Defense-Industry-ERP-Application/wiki/Project-Report)
 
 * [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Defense-Industry-ERP-Application/wiki/Test-Plan)
 
