@@ -267,29 +267,29 @@ The admin must change the authority of the user when necessary.
 ![image](https://user-images.githubusercontent.com/73291023/120102747-34f84980-c155-11eb-840a-974c6296c4c1.png)
 ## 6.50 GUI.HR.EDIT.01
 ![image](https://user-images.githubusercontent.com/73291023/120102753-404b7500-c155-11eb-9dde-a66afc826a57.png)
-## 6.52 GUI.HR.EDIT.02
+## 6.51 GUI.HR.EDIT.02
 ![image](https://user-images.githubusercontent.com/73291023/120102794-6a9d3280-c155-11eb-969a-c0c118f30fc3.png)
-## 6.53 GUI.HR.DET
+## 6.52 GUI.HR.DET
 ![image](https://user-images.githubusercontent.com/73291023/120102803-77218b00-c155-11eb-948a-33330328ad20.png)
-## 6.54 GUI.ACC.01
+## 6.53 GUI.ACC.01
 ![image](https://user-images.githubusercontent.com/73291023/120102822-86083d80-c155-11eb-9ed2-da598799c731.png)
-## 6.55 GUI.ACC.02
+## 6.54 GUI.ACC.02
 ![image](https://user-images.githubusercontent.com/73291023/120102851-9cae9480-c155-11eb-96b4-679ec1b88bb8.png)
-## 6.56 GUI.ACC.EDIT.01
+## 6.55 GUI.ACC.EDIT.01
 ![image](https://user-images.githubusercontent.com/73291023/120102867-adf7a100-c155-11eb-93c6-31de3c494921.png)
-## 6.57 GUI.ACC.EDIT.02
+## 6.56 GUI.ACC.EDIT.02
 ![image](https://user-images.githubusercontent.com/73291023/120102881-b9e36300-c155-11eb-8e47-eb898f963afc.png)
-## 6.58 GUI.ACC.DET
+## 6.57 GUI.ACC.DET
 ![image](https://user-images.githubusercontent.com/73291023/120102893-c667bb80-c155-11eb-9999-25e1603cbb73.png)
-## 6.59 ADM.AD.LOG.01
+## 6.58 ADM.AD.LOG.01
 ![image](https://user-images.githubusercontent.com/73291023/120102906-da132200-c155-11eb-8a4d-09cf0dd37b97.png)
 ## 6.59 ADM.AD.LOG.02
 ![image](https://user-images.githubusercontent.com/73291023/120102911-e26b5d00-c155-11eb-9ab4-03bbd5c6b24b.png)
-## 6.59 ADM.REC
+## 6.60 ADM.REC
 ![image](https://user-images.githubusercontent.com/73291023/120102924-ee571f00-c155-11eb-9ac5-77c4f4fb2910.png)
-## 6.59 ADM.AUT
+## 6.61 ADM.AUT
 ![image](https://user-images.githubusercontent.com/73291023/120102934-f8791d80-c155-11eb-9292-1589f21219ac.png)
-## 6.59 ADM.DEL
+## 6.62 ADM.DEL
 ![image](https://user-images.githubusercontent.com/73291023/120102944-0464df80-c156-11eb-81bd-210202b3e936.png)
-## 6.59 ADM.EDIT
+## 6.63 ADM.EDIT
 ![image](https://user-images.githubusercontent.com/73291023/120102958-1181ce80-c156-11eb-8d40-28edbc806827.png)
