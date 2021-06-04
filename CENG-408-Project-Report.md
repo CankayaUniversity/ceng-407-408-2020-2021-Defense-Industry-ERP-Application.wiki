@@ -1212,4 +1212,4 @@ The second style we take as a basis is;
 The Spiral model emphasizes that it is imperative to return to the same phases, the Spiral model considers the risks that are ignored in the waterfall model, The Project is divided into cycles and the risks of each cycle are handled separately. In this way, it is possible to transfer the company's production process to the most accurate application in the ERP project.
 ## Special Thanks
 
-We would like to thank first of all our teacher Roya Choupani who helped and supported us in this project, our school research assistant Kaan Çağhan Özaydın for their support in technical matters, CDK Defense company employees and the board of directors.
+We would like to thank our teachers, Roya Choupani and Müslim Bozyiğit, who helped and supported us in this project, our school research assistant Kaan Çağhan Özaydın for their support in technical matters, CDK Defense company employees and the board of directors.
