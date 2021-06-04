@@ -266,35 +266,35 @@ ERP system; It will be used by tester, warehouseman, human resource, first quali
 
 ### 7.1.1 Admin Table
 
-![SDD_7 1 1](https://user-images.githubusercontent.com/73291122/103477030-b4166b00-4dcb-11eb-84cc-a87eb0165cef.png)
+![Blank diagram (9)](https://user-images.githubusercontent.com/73291023/120755348-8e29f980-c516-11eb-8a44-073b21acdc76.jpeg)
 
 ### 7.1.2 Accounting Table
 
-![SDD_7 1 2](https://user-images.githubusercontent.com/73291122/103477032-b4166b00-4dcb-11eb-9e37-d67506e93c37.png)
+![accounting](https://user-images.githubusercontent.com/73291023/120755743-0d1f3200-c517-11eb-8ab7-5bc4a48ac5bd.jpeg)
 
 ### 7.1.3 FirstQuality Table
 
-![SDD_7 1 3](https://user-images.githubusercontent.com/73291122/103477034-b4af0180-4dcb-11eb-92b4-00b486ede741.png)
+![firstq](https://user-images.githubusercontent.com/73291023/120756017-625b4380-c517-11eb-89b7-42d99990a0ca.jpeg)
 
 ### 7.1.4 HumanResources Table
 
-![SDD_7 1 4](https://user-images.githubusercontent.com/73291122/103477035-b4af0180-4dcb-11eb-906b-0538de63073e.png)
+![humanre](https://user-images.githubusercontent.com/73291023/120756333-ca118e80-c517-11eb-86ca-e13a315c13a5.jpeg)
 
 ### 7.1.5 Production Table
 
-![SDD_7 1 5](https://user-images.githubusercontent.com/73291122/103477036-b5479800-4dcb-11eb-9b43-bf0ae968e2eb.png)
+![production](https://user-images.githubusercontent.com/73291023/120756663-355b6080-c518-11eb-9805-4dc2f9bdf3a7.jpeg)
 
 ### 7.1.6 WareHouse Table
 
-![SDD_7 1 6](https://user-images.githubusercontent.com/73291122/103477037-b5479800-4dcb-11eb-8520-13bd0d310ef0.png)
+![warehouse](https://user-images.githubusercontent.com/73291023/120756867-794e6580-c518-11eb-946b-0059a0623fc0.jpeg)
 
 ### 7.1.7 Shipment
 
-![SDD_7 1 7](https://user-images.githubusercontent.com/73291122/103477027-b2e53e00-4dcb-11eb-9a8d-d93c6df6725d.png)
+![Blank diagram (8)](https://user-images.githubusercontent.com/73291023/120755096-312e4380-c516-11eb-98fe-5338e0199a7d.jpeg)
 
 ### 7.1.8 RecordProduct Table
 
-![SDD_7 1 8](https://user-images.githubusercontent.com/73291122/103477028-b37dd480-4dcb-11eb-818f-82968fda7278.png)
+![recordproduct](https://user-images.githubusercontent.com/73291023/120757230-f11c9000-c518-11eb-89ed-c03fddd8c93a.jpeg)
 
 ## 7.2 Database Diagram
 
