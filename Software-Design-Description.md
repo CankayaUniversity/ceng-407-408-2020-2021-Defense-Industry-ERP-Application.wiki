@@ -258,7 +258,7 @@ ERP system; It will be used by tester, warehouseman, human resource, first quali
 
 ## 6.3 Activity Diagram
 
-![SDD_Figure14](https://user-images.githubusercontent.com/73291122/103477021-ac56c680-4dcb-11eb-80e3-4b3d6b7343d5.png)
+![image](https://user-images.githubusercontent.com/73291122/120937165-9780b500-c714-11eb-8faf-e00f43baf895.png)
 
 # 7  Database Design
 
