@@ -126,8 +126,6 @@ The ability of unauthorized users to do or cannot edit the product will be teste
 The ability of unauthorized users to display product details will be tested.
 ### 5.2.1.7.4 Shipment COC Button (GUI.SH.COC)
 The COC document is tested as pdf to the computer.
-### 5.2.1.7.5 Shipment COC Record Button (GUI.SH.MAIL)
-The sending of the COC pdf to the e-mail address entered will be tested.
 ## 5.2.1.8 Human Resource (GUI.HR)
 With this button on the interface, all users will be tested to view the product list.
 ### 5.2.1.8.1 Human Resource Delete Button (GUI.HR.DEL)
@@ -149,7 +147,7 @@ The ability of unauthorized users to display product details will be tested.
 ![4](https://user-images.githubusercontent.com/73291023/120100424-6408be00-c149-11eb-8bba-7ebe6211d2ea.jpeg)
 ![5](https://user-images.githubusercontent.com/73291023/120100427-6539eb00-c149-11eb-9bcd-06869af4f872.jpeg)
 ![6](https://user-images.githubusercontent.com/73291023/120100430-666b1800-c149-11eb-956b-3c009a73f77d.jpeg)
-![7](https://user-images.githubusercontent.com/73291023/120100433-679c4500-c149-11eb-9c2d-36505d7640e7.jpeg)
+![image](https://user-images.githubusercontent.com/73291122/121427287-37407c00-c97d-11eb-8739-8a9c573a0c01.png)
 ![8](https://user-images.githubusercontent.com/73291023/120100434-6834db80-c149-11eb-8a16-467dd48242b9.jpeg)
 ![9](https://user-images.githubusercontent.com/73291023/120100435-69660880-c149-11eb-9d6a-b599b265b450.jpeg)
 ## 5.3- Admin Mode
@@ -255,41 +253,39 @@ The admin must change the authority of the user when necessary.
 ![image](https://user-images.githubusercontent.com/73291023/120102396-74be3180-c153-11eb-9798-2bb87ff043bd.png)
 ## 6.44 GUI.SH.COC
 ![image](https://user-images.githubusercontent.com/73291023/120102615-82c08200-c154-11eb-8f74-6f61bc490695.png)
-## 6.45 GUI.SH.MAIL
-![image](https://user-images.githubusercontent.com/73291023/120102703-f5316200-c154-11eb-817a-afe518a0483e.png)
-## 6.46 GUI.HR.01
+## 6.45 GUI.HR.01
 ![image](https://user-images.githubusercontent.com/73291023/120102712-0bd7b900-c155-11eb-9160-8b108c936b39.png)
-## 6.47 GUI.HR.02
+## 6.46 GUI.HR.02
 ![image](https://user-images.githubusercontent.com/73291023/120102728-1d20c580-c155-11eb-8263-4e27772c30ee.png)
-## 6.48 GUI.HR.DEL.01
+## 6.47 GUI.HR.DEL.01
 ![image](https://user-images.githubusercontent.com/73291023/120102740-2873f100-c155-11eb-877c-0a90a1569435.png)
-## 6.49 GUI.HR.DEL.02
+## 6.48 GUI.HR.DEL.02
 ![image](https://user-images.githubusercontent.com/73291023/120102747-34f84980-c155-11eb-840a-974c6296c4c1.png)
-## 6.50 GUI.HR.EDIT.01
+## 6.49 GUI.HR.EDIT.01
 ![image](https://user-images.githubusercontent.com/73291023/120102753-404b7500-c155-11eb-9dde-a66afc826a57.png)
-## 6.51 GUI.HR.EDIT.02
+## 6.50 GUI.HR.EDIT.02
 ![image](https://user-images.githubusercontent.com/73291023/120102794-6a9d3280-c155-11eb-969a-c0c118f30fc3.png)
-## 6.52 GUI.HR.DET
+## 6.51 GUI.HR.DET
 ![image](https://user-images.githubusercontent.com/73291023/120102803-77218b00-c155-11eb-948a-33330328ad20.png)
-## 6.53 GUI.ACC.01
+## 6.52 GUI.ACC.01
 ![image](https://user-images.githubusercontent.com/73291023/120102822-86083d80-c155-11eb-9ed2-da598799c731.png)
-## 6.54 GUI.ACC.02
+## 6.53 GUI.ACC.02
 ![image](https://user-images.githubusercontent.com/73291023/120102851-9cae9480-c155-11eb-96b4-679ec1b88bb8.png)
-## 6.55 GUI.ACC.EDIT.01
+## 6.54 GUI.ACC.EDIT.01
 ![image](https://user-images.githubusercontent.com/73291023/120102867-adf7a100-c155-11eb-93c6-31de3c494921.png)
-## 6.56 GUI.ACC.EDIT.02
+## 6.55 GUI.ACC.EDIT.02
 ![image](https://user-images.githubusercontent.com/73291023/120102881-b9e36300-c155-11eb-8e47-eb898f963afc.png)
-## 6.57 GUI.ACC.DET
+## 6.56 GUI.ACC.DET
 ![image](https://user-images.githubusercontent.com/73291023/120102893-c667bb80-c155-11eb-9999-25e1603cbb73.png)
-## 6.58 ADM.AD.LOG.01
+## 6.57 ADM.AD.LOG.01
 ![image](https://user-images.githubusercontent.com/73291023/120102906-da132200-c155-11eb-8a4d-09cf0dd37b97.png)
-## 6.59 ADM.AD.LOG.02
+## 6.58 ADM.AD.LOG.02
 ![image](https://user-images.githubusercontent.com/73291023/120102911-e26b5d00-c155-11eb-9ab4-03bbd5c6b24b.png)
-## 6.60 ADM.REC
+## 6.59 ADM.REC
 ![image](https://user-images.githubusercontent.com/73291023/120102924-ee571f00-c155-11eb-9ac5-77c4f4fb2910.png)
-## 6.61 ADM.AUT
+## 6.60 ADM.AUT
 ![image](https://user-images.githubusercontent.com/73291023/120102934-f8791d80-c155-11eb-9292-1589f21219ac.png)
-## 6.62 ADM.DEL
+## 6.61 ADM.DEL
 ![image](https://user-images.githubusercontent.com/73291023/120102944-0464df80-c156-11eb-81bd-210202b3e936.png)
-## 6.63 ADM.EDIT
+## 6.62 ADM.EDIT
 ![image](https://user-images.githubusercontent.com/73291023/120102958-1181ce80-c156-11eb-8d40-28edbc806827.png)
