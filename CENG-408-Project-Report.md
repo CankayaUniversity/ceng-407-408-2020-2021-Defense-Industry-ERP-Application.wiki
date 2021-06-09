@@ -637,6 +637,10 @@ Design Document parts are:
 
 ![classDiagram](https://user-images.githubusercontent.com/73291122/104565796-de82e680-565d-11eb-86b1-6ee2c2fc08d8.png)
 
+### 5.2.3 Activity Diagram
+
+![DiagramActivity](https://user-images.githubusercontent.com/73291122/121404306-83cb8d80-c964-11eb-85d4-907e6f788a06.png)
+
 ## 5.3 Data Structure Design
 ### 5.3.1 Tables
 ### 5.3.1.1 Admin Table
